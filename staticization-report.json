@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "project": "project-13138399",
+  "generated_at": "2026-08-21 14:22:44",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/category/guoman",
+    "/category/hanman",
+    "/category/lixian",
+    "/category/meiman",
+    "/category/mianfei",
+    "/category/riman",
+    "/faq",
+    "/review/hanmantang",
+    "/review/heibai-manhua",
+    "/review/manku",
+    "/review/manyou-xingqiu",
+    "/review/manyouwu",
+    "/review/ranman",
+    "/review/xingman",
+    "/review/yiyue-manhua",
+    "/review/zhuiman-hezi"
+  ],
+  "route_count": 18,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
